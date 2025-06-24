@@ -71,7 +71,7 @@ gcc_toolchain("linux_arm_clang") {
 }
 
 gcc_toolchain("linux_arm64_gcc") {
-  _toolprefix = "aarch64-linux-gnu-"
+  _toolprefix = "aarch64-poky-linux-"
 
   cc = "${_toolprefix}gcc"
   cxx = "${_toolprefix}g++"
