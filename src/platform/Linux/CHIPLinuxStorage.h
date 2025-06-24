@@ -38,15 +38,15 @@
 #include <string>
 
 #ifndef FATCONFDIR
-#define FATCONFDIR "/tmp"
+#define FATCONFDIR "/home/root/matter_cert"
 #endif
 
 #ifndef SYSCONFDIR
-#define SYSCONFDIR "/tmp"
+#define SYSCONFDIR "/home/root/matter_cert"
 #endif
 
 #ifndef LOCALSTATEDIR
-#define LOCALSTATEDIR "/tmp"
+#define LOCALSTATEDIR "/home/root/matter_cert"
 #endif
 
 #define CHIP_DEFAULT_FACTORY_PATH                                                                                                  \

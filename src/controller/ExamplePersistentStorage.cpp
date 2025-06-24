@@ -52,7 +52,7 @@ const char * GetUsedDirectory(const char * directory)
 
     if (dir == nullptr)
     {
-        dir = "/tmp";
+        dir = "/home/root/matter_cert";
     }
 
     return dir;
